@@ -1,0 +1,23 @@
+$main-color:#000;
+$second-color:#ffffff;
+
+$laptop:1024px;
+$table:768px;
+$mobile:540px;
+
+@mixin laptop{
+     @media (max-width:#{$laptop}) {
+        @content;
+  }
+}
+
+@mixin table{
+     @media (max-width:#{$table}) {
+        @content;
+  }
+}
+@mixin mobile{
+     @media (max-width:#{$mobile}) {
+        @content;
+  }
+}
